@@ -1,4 +1,4 @@
-baseURL = 'https://sharkberry.onthewifi.com/'
+baseURL = 'sharkberry.onthewifi.com'
 locale = 'en-us'
 title = '🦈🍓Sharkberry'
 theme = 'somestyleplease'
